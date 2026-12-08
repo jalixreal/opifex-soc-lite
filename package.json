@@ -1,0 +1,13 @@
+{
+  "name": "opifex-soc-lite",
+  "version": "1.0.0",
+  "description": "OPİFEX SOC LITE - Canlı Güvenlik İzleme Paneli ve Honeypot Sensörü",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "jalixreal",
+  "homepage": "https://opifex.com.tr/",
+  "license": "MIT",
+  "type": "commonjs"
+}
